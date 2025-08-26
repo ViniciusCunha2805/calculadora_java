@@ -8,8 +8,8 @@ public class Main {
         int op;
 
         a = sc.nextDouble();
-        b = sc.nextDouble();
         op = sc.nextInt();
+        b = sc.nextDouble();
 
         if (op == 1) r = a + b;
         else if (op == 2) r = a - b;
